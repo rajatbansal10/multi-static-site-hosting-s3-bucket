@@ -1,0 +1,1 @@
+# multi-static-site-hosting-s3-bucket
