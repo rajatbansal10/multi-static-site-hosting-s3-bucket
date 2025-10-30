@@ -1,0 +1,128 @@
+===============================================
+ISKCON Guna Website - Image Directory Guide
+===============================================
+
+This directory should contain all images for the ISKCON Guna website.
+Please add your temple's actual images before deploying to AWS S3.
+
+===============================================
+REQUIRED IMAGES
+===============================================
+
+1. radha-govinda.jpg
+   - Description: Main deity photo of Sri Sri Radha-Govinda
+   - Usage: Displayed on the Home page (index.html)
+   - Recommended Size: 1200x800 pixels (landscape)
+   - Format: JPEG
+   - Max File Size: 500 KB (optimize for web)
+   - Tips: High-quality photo taken during darshan, well-lit, centered
+
+2. temple-scene-1.jpg
+   - Description: Interior temple scene or altar view
+   - Usage: Home page image grid
+   - Recommended Size: 800x600 pixels
+   - Format: JPEG
+   - Max File Size: 400 KB
+   - Tips: Show temple atmosphere, devotional activities, or deity worship
+
+3. temple-scene-2.jpg
+   - Description: Evening arati, kirtan, or devotees gathering
+   - Usage: Home page image grid
+   - Recommended Size: 800x600 pixels
+   - Format: JPEG
+   - Max File Size: 400 KB
+   - Tips: Capture the vibrant devotional atmosphere
+
+===============================================
+OPTIONAL IMAGES (for future enhancement)
+===============================================
+
+- sunday-feast.jpg - Sunday feast program photos
+- book-distribution.jpg - Devotees distributing books
+- harinama.jpg - Street kirtan/harinama sankirtan
+- youth-program.jpg - Youth activities
+- temple-exterior.jpg - Outside view of the temple
+- srila-prabhupada.jpg - Photo of Srila Prabhupada
+- festival-*.jpg - Various festival celebrations
+
+===============================================
+IMAGE OPTIMIZATION TIPS
+===============================================
+
+1. Use JPEG format for photos (smaller file size)
+2. Use PNG format for logos or graphics with transparency
+3. Compress images before uploading:
+   - Online: TinyPNG.com, Squoosh.app
+   - Desktop: Photoshop, GIMP, ImageOptim
+4. Target file sizes:
+   - Hero images: 300-500 KB
+   - Thumbnail images: 100-200 KB
+   - Background images: 200-400 KB
+
+5. Recommended dimensions:
+   - Full-width hero images: 1920x1080px or 1600x900px
+   - Content images: 1200x800px
+   - Thumbnails: 400x300px or 600x400px
+
+===============================================
+HOW TO ADD IMAGES
+===============================================
+
+Method 1: Direct File Placement (Before Deployment)
+---------------------------------------------------
+1. Save your images in this directory (assets/img/)
+2. Name them exactly as specified above
+3. Deploy to AWS S3 along with other files
+
+Method 2: Upload to S3 (After Deployment)
+------------------------------------------
+1. Go to AWS S3 Console
+2. Navigate to your bucket → assets/img/
+3. Click "Upload"
+4. Add your image files
+5. Click "Upload"
+6. Test the website to ensure images load
+
+===============================================
+IMAGE COPYRIGHT & PERMISSIONS
+===============================================
+
+✓ Ensure you have rights to use all images
+✓ Use only photos taken by temple members or with proper permission
+✓ Avoid copyrighted images from other sources
+✓ Consider watermarking temple photos with "© ISKCON Guna"
+
+===============================================
+TESTING IMAGES
+===============================================
+
+After adding images, test on:
+1. Desktop browser (Chrome, Firefox, Safari)
+2. Mobile browser (iOS Safari, Android Chrome)
+3. Different screen sizes
+4. Slow internet connection (to check loading time)
+
+===============================================
+PLACEHOLDER IMAGES
+===============================================
+
+Until you add actual photos, the website will show:
+- Alt text describing the image
+- A placeholder message asking to add images
+- The layout will work correctly, just without visual content
+
+===============================================
+NEED HELP?
+===============================================
+
+If you need assistance with:
+- Taking photos
+- Optimizing images
+- Uploading to S3
+- Technical issues
+
+Contact a web developer or refer to README.md for more details.
+
+===============================================
+Hare Krishna! 🙏
+===============================================
